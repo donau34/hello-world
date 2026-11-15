@@ -1,6 +1,6 @@
 # Privacy Policy / Gizlilik Politikası
 
-**Last Updated / Son Güncelleme:** October 31, 2026 / 31 Ekim 2026  
+**Last Updated / Son Güncelleme:** November 15, 2026 / 15 Kasım 2026  
 **Application / Uygulama:** Kamp: Çadır ve Ağaç Bulmacası (Tents & Trees Puzzle)  
 **Package Name / Paket Adı:** `com.puzzle.kamp.tents`  
 **Developer / Geliştirici:** Tuna Tahsildaroğlu  
@@ -11,30 +11,38 @@
 ## English
 
 ### 1. Introduction
-This Privacy Policy applies to the mobile game **Kamp: Çadır ve Ağaç Bulmacası (Tents & Trees Puzzle)**. We value your privacy and are committed to protecting it. This document explains what information is collected, how it is used, and your rights.
+This Privacy Policy applies to the mobile game **Kamp: Çadır ve Ağaç Bulmacası (Tents & Trees Puzzle)**. We value your privacy and are committed to protecting it. This document explains what information is collected by the application and third-party SDKs, how it is used, and your choices.
 
 ### 2. Information We Collect
-- **Personal Data:** The application **does NOT** collect, store, or share any personally identifiable information (such as your name, email address, physical address, or phone number).
-- **Local On-Device Storage:** The game saves your current progress, puzzle states, best completion times, win statistics, undo history, token balance, and user preferences (such as dark mode, vibration, and sound) locally on your device using Android SharedPreferences. This data never leaves your device and is deleted if you clear application data or uninstall the game.
+- **Personal Information You Provide:** The application **does NOT** require registration and **does NOT** collect your name, email address, physical address, or phone number.
+- **Local On-Device Storage:** The game saves your current progress, puzzle states, best completion times, win statistics, undo history, token balance, and preferences (such as dark mode, vibration, and language) locally on your device using Android `SharedPreferences`. This data stays on your device and is deleted if you clear application data or uninstall the game.
 
-### 3. Third-Party Services and Advertising
-To support the development and maintenance of this free game, we use **Google AdMob (Google Mobile Ads SDK)** to serve banner and rewarded video advertisements.
-- Google AdMob and its advertising partners may collect and process device identifiers (such as Google Advertising ID), IP address, and app usage data for ad personalization, frequency capping, fraud prevention, and analytics.
-- For more details on how Google handles advertising data, please review [Google's Privacy & Terms](https://policies.google.com/privacy) and [How Google uses information from sites or apps that use our services](https://policies.google.com/technologies/partner-sites).
-- You can manage or reset your advertising identifier and opt out of personalized ads at any time via your Android device settings (**Settings > Google > Ads**).
+### 3. Third-Party Services (Advertising, Analytics, and Crash Reporting)
+To support, maintain, and improve this free game, we use the following Google services:
+
+- **Google AdMob (Google Mobile Ads SDK):** Used to display banner and rewarded video advertisements. Google AdMob and its partners may collect and process device identifiers (such as Google Advertising ID), IP address, coarse location inferred from IP, and ad interaction data for ad delivery, personalization (where permitted), frequency capping, and fraud prevention.
+- **Firebase Analytics (Google LLC):** Used to understand aggregated, non-personally-identifiable app usage (such as puzzle starts, puzzle completions, screen views, and rewarded ad events) so we can improve gameplay balance and user experience. Firebase Analytics may collect app-instance identifiers, device model, OS version, and usage events.
+- **Firebase Crashlytics (Google LLC):** Used to collect crash reports, stack traces, non-fatal error logs (such as ad-load error codes), and basic device state information (OS version, device model) to diagnose bugs and improve app stability.
+
+For more information on how Google processes data in these services, please review:
+- [Google Privacy & Terms](https://policies.google.com/privacy)
+- [How Google uses information from sites or apps that use our services](https://policies.google.com/technologies/partner-sites)
+- [Privacy and Security in Firebase](https://firebase.google.com/support/privacy)
+
+You can reset your Google Advertising ID or opt out of personalized ads at any time in your Android device settings (**Settings > Google > Ads**).
 
 ### 4. Permissions
 - **Vibration (`android.permission.VIBRATE`):** Used solely to provide haptic feedback during gameplay interactions.
-- **Internet (`android.permission.INTERNET` & `ACCESS_NETWORK_STATE`):** Required exclusively for loading advertisements via Google AdMob and checking network connectivity.
+- **Internet & Network State (`android.permission.INTERNET`, `android.permission.ACCESS_NETWORK_STATE`):** Used to load advertisements via Google AdMob, send diagnostics/analytics via Firebase, and support Google Play In-App Updates & In-App Review.
 
 ### 5. Children's Privacy
-The game is suitable for general audiences and puzzle enthusiasts of all ages. We do not knowingly collect personal information from children under the age of 13.
+This game is intended for general audiences aged 13 and older. We do not knowingly collect personal information from children under the age of 13. If you believe a child under 13 has provided personal information, please contact us so we can take appropriate action.
 
 ### 6. Changes to This Policy
-We may update our Privacy Policy periodically. Any changes will be posted on this page with an updated revision date.
+We may update this Privacy Policy periodically. Any changes will be posted on this page with an updated revision date.
 
 ### 7. Contact Us
-If you have any questions or feedback regarding this Privacy Policy, please contact us at:  
+If you have any questions or requests regarding this Privacy Policy, please contact us at:  
 **Email:** tunatahsildaroglu@gmail.com
 
 ---
@@ -42,28 +50,36 @@ If you have any questions or feedback regarding this Privacy Policy, please cont
 ## Türkçe
 
 ### 1. Giriş
-Bu Gizlilik Politikası, **Kamp: Çadır ve Ağaç Bulmacası (Tents & Trees Puzzle)** mobil oyunu için geçerlidir. Kullanıcılarımızın gizliliğine büyük önem veriyoruz. Bu metin, toplanan verileri, kullanım amaçlarını ve haklarınızı açıklamak üzere hazırlanmıştır.
+Bu Gizlilik Politikası, **Kamp: Çadır ve Ağaç Bulmacası (Tents & Trees Puzzle)** mobil oyunu için geçerlidir. Kullanıcılarımızın gizliliğine önem veriyoruz. Bu metin, uygulama ve bünyesindeki üçüncü taraf SDK'lar tarafından işlenen verileri, kullanım amaçlarını ve haklarınızı açıklamak amacıyla hazırlanmıştır.
 
 ### 2. Toplanan Veriler
-- **Kişisel Veriler:** Uygulama kullanıcıların adı, e-posta adresi, telefon numarası veya konumu gibi hiçbir kişisel kimlik bilgisini **TOPLAMAZ ve DEPOLAMAZ**.
-- **Cihaz İçi Yerel Veri Saklama:** Oyun içi ilerlemeniz, çözülmekte olan bulmaca durumu, en iyi süreler, kazanma istatistikleri, geri alma geçmişi, jeton bakiyesi ve kullanıcı tercihleri (gece modu, ses, titreşim) yalnızca cihazınızın kendi yerel hafızasında (SharedPreferences) saklanır. Bu veriler hiçbir sunucuya aktarılmaz; uygulamayı sildiğinizde veya verilerini temizlediğinizde silinir.
+- **Doğrudan Sağlanan Kişisel Veriler:** Uygulama üyelik gerektirmez; adınız, e-posta adresiniz, telefon numaranız veya açık adresiniz gibi doğrudan kimlik bilgilerinizi **TOPLAMAZ**.
+- **Cihaz İçi Yerel Veri Saklama:** Oyun ilerlemeniz, devam eden bulmaca durumunuz, en iyi süreleriniz, kazanma istatistikleriniz, geri alma geçmişiniz, jeton bakiyeniz ve uygulama tercihleriniz (koyu tema, titreşim, dil) yalnızca cihazınızın yerel hafızasında (`SharedPreferences`) saklanır. Uygulamayı sildiğinizde veya uygulama verilerini temizlediğinizde bu veriler silinir.
 
-### 3. Üçüncü Taraf Hizmetleri ve Reklamlar
-Bu ücretsiz oyunu desteklemek amacıyla uygulamamızda **Google AdMob (Google Mobile Ads SDK)** kullanılmaktadır.
-- Google AdMob, reklamların sunulması, sahtekarlığın önlenmesi ve sıklık kısıtlaması amacıyla cihaz tanımlayıcıları (Google Reklam Kimliği), IP adresi ve temel teşhis bilgilerini toplayabilir.
-- Google'ın veri işleme politikası hakkında ayrıntılı bilgi için [Google Gizlilik Politikası](https://policies.google.com/privacy) sayfasını inceleyebilirsiniz.
-- Android cihazınızın **Ayarlar > Google > Reklamlar** menüsünden kişiselleştirilmiş reklamları kapatabilir veya reklam kimliğinizi dilediğiniz zaman sıfırlayabilirsiniz.
+### 3. Üçüncü Taraf Hizmetleri (Reklam, Analitik ve Çökme Raporlama)
+Bu ücretsiz oyunu desteklemek, hataları tespit etmek ve oyun deneyimini geliştirmek amacıyla aşağıdaki Google hizmetleri kullanılmaktadır:
+
+- **Google AdMob (Google Mobile Ads SDK):** Banner ve ödüllü video reklamların sunulması için kullanılır. Google AdMob ve iş ortakları; reklam sunumu, kişiselleştirme (izin verildiği ölçüde), sıklık kısıtlaması ve sahtekarlığın önlenmesi amacıyla cihaz tanımlayıcıları (Google Reklam Kimliği), IP adresi ve reklam etkileşim verilerini işleyebilir.
+- **Firebase Analytics (Google LLC):** Bulmaca başlatma, tamamlama, ekran görüntüleme ve ödüllü reklam kullanımı gibi toplu ve anonimleştirilmiş kullanım istatistiklerini analiz ederek oyunu iyileştirmek için kullanılır. Uygulama örneği tanımlayıcısı, cihaz modeli, işletim sistemi sürümü ve uygulama içi olay verilerini işleyebilir.
+- **Firebase Crashlytics (Google LLC):** Uygulama çökmelerini, yığın izlerini (stack trace) ve reklam yükleme hatası gibi ölümcül olmayan (non-fatal) teknik hata kayıtlarını toplayarak kararlılığı artırmak için kullanılır.
+
+Google'ın bu hizmetlerdeki veri işleme esasları hakkında ayrıntılı bilgi için:
+- [Google Gizlilik Politikası](https://policies.google.com/privacy)
+- [Google İş Ortağı Uygulamalarındaki Verileri Nasıl Kullanır](https://policies.google.com/technologies/partner-sites)
+- [Firebase Gizlilik ve Güvenlik](https://firebase.google.com/support/privacy)
+
+Android cihazınızın **Ayarlar > Google > Reklamlar** menüsünden reklam kimliğinizi sıfırlayabilir veya kişiselleştirilmiş reklamları kapatabilirsiniz.
 
 ### 4. İzinler
-- **Titreşim (`android.permission.VIBRATE`):** Oyun içi hamlelerde dokunsal geri bildirim sağlamak amacıyla kullanılır.
-- **İnternet (`android.permission.INTERNET`):** Yalnızca Google AdMob üzerinden reklamların yüklenmesi için kullanılır.
+- **Titreşim (`android.permission.VIBRATE`):** Yalnızca oyun içi hamlelerde dokunsal geri bildirim sağlamak için kullanılır.
+- **İnternet ve Ağ Durumu (`android.permission.INTERNET`, `android.permission.ACCESS_NETWORK_STATE`):** Google AdMob reklamlarını yüklemek, Firebase Analytics/Crashlytics teknik verilerini iletmek ve Google Play uygulama içi güncelleme/değerlendirme akışlarını çalıştırmak için kullanılır.
 
 ### 5. Çocukların Gizliliği
-Uygulamamız her yaştan bulmaca sever için tasarlanmıştır. 13 yaşın altındaki çocuklardan bilerek herhangi bir kişisel veri toplanmamaktadır.
+Bu uygulama 13 yaş ve üzeri genel kitleye yöneliktir. 13 yaşın altındaki çocuklardan bilerek kişisel veri toplanmamaktadır.
 
 ### 6. Değişiklikler
-Gizlilik Politikası zaman zaman güncellenebilir. Değişiklikler bu sayfada güncel tarihle birlikte yayınlanacaktır.
+Bu Gizlilik Politikası zaman zaman güncellenebilir. Güncellemeler bu sayfada yeni revizyon tarihiyle yayınlanır.
 
 ### 7. İletişim
-Gizlilik Politikası ile ilgili her türlü soru ve geri bildiriminiz için bizimle iletişime geçebilirsiniz:  
+Gizlilik Politikası ile ilgili her türlü soru ve talebiniz için bizimle iletişime geçebilirsiniz:  
 **E-posta:** tunatahsildaroglu@gmail.com
