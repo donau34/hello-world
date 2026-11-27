@@ -1,6 +1,6 @@
 # Privacy Policy / Gizlilik Politikası
 
-**Last Updated / Son Güncelleme:** November 15, 2026 / 15 Kasım 2026  
+**Last Updated / Son Güncelleme:** November 27, 2026 / 27 Kasım 2026  
 **Application / Uygulama:** Kamp: Çadır ve Ağaç Bulmacası (Tents & Trees Puzzle)  
 **Package Name / Paket Adı:** `com.puzzle.kamp.tents`  
 **Developer / Geliştirici:** Tuna Tahsildaroğlu  
@@ -18,22 +18,23 @@ This Privacy Policy applies to the mobile game **Kamp: Çadır ve Ağaç Bulmaca
 - **Local On-Device Storage:** The game saves your current progress, puzzle states, best completion times, win statistics, undo history, token balance, and preferences (such as dark mode, vibration, and language) locally on your device using Android `SharedPreferences`. This data stays on your device and is deleted if you clear application data or uninstall the game.
 
 ### 3. Third-Party Services (Advertising, Analytics, and Crash Reporting)
-To support, maintain, and improve this free game, we use the following Google services:
+To support, maintain, and improve this free game, we use the following third-party services:
 
-- **Google AdMob (Google Mobile Ads SDK):** Used to display banner and rewarded video advertisements. Google AdMob and its partners may collect and process device identifiers (such as Google Advertising ID), IP address, coarse location inferred from IP, and ad interaction data for ad delivery, personalization (where permitted), frequency capping, and fraud prevention.
+- **Unity LevelPlay (ironSource) & Unity Ads:** Used to mediate and display banner and rewarded video advertisements. Unity LevelPlay, Unity Ads, and their mediation partners may collect and process device identifiers (such as Google Advertising ID), IP address, approximate location inferred from IP, device information, and ad interaction/diagnostic data for ad delivery, personalization (where permitted), frequency capping, measurement, and fraud prevention.
 - **Firebase Analytics (Google LLC):** Used to understand aggregated, non-personally-identifiable app usage (such as puzzle starts, puzzle completions, screen views, and rewarded ad events) so we can improve gameplay balance and user experience. Firebase Analytics may collect app-instance identifiers, device model, OS version, and usage events.
 - **Firebase Crashlytics (Google LLC):** Used to collect crash reports, stack traces, non-fatal error logs (such as ad-load error codes), and basic device state information (OS version, device model) to diagnose bugs and improve app stability.
 
-For more information on how Google processes data in these services, please review:
+For more information on how these providers process data, please review:
+- [Unity Privacy Policy](https://unity.com/legal/privacy-policy)
+- [ironSource / Unity LevelPlay Privacy Policy](https://developers.is.com/ironsource-mobile/air/ironsource-mobile-privacy-policy/)
 - [Google Privacy & Terms](https://policies.google.com/privacy)
-- [How Google uses information from sites or apps that use our services](https://policies.google.com/technologies/partner-sites)
 - [Privacy and Security in Firebase](https://firebase.google.com/support/privacy)
 
 You can reset your Google Advertising ID or opt out of personalized ads at any time in your Android device settings (**Settings > Google > Ads**).
 
 ### 4. Permissions
 - **Vibration (`android.permission.VIBRATE`):** Used solely to provide haptic feedback during gameplay interactions.
-- **Internet & Network State (`android.permission.INTERNET`, `android.permission.ACCESS_NETWORK_STATE`):** Used to load advertisements via Google AdMob, send diagnostics/analytics via Firebase, and support Google Play In-App Updates & In-App Review.
+- **Internet & Network State (`android.permission.INTERNET`, `android.permission.ACCESS_NETWORK_STATE`):** Used to load advertisements via Unity LevelPlay / Unity Ads, send diagnostics/analytics via Firebase, and support Google Play In-App Updates & In-App Review.
 
 ### 5. Children's Privacy
 This game is intended for general audiences aged 13 and older. We do not knowingly collect personal information from children under the age of 13. If you believe a child under 13 has provided personal information, please contact us so we can take appropriate action.
@@ -57,22 +58,23 @@ Bu Gizlilik Politikası, **Kamp: Çadır ve Ağaç Bulmacası (Tents & Trees Puz
 - **Cihaz İçi Yerel Veri Saklama:** Oyun ilerlemeniz, devam eden bulmaca durumunuz, en iyi süreleriniz, kazanma istatistikleriniz, geri alma geçmişiniz, jeton bakiyeniz ve uygulama tercihleriniz (koyu tema, titreşim, dil) yalnızca cihazınızın yerel hafızasında (`SharedPreferences`) saklanır. Uygulamayı sildiğinizde veya uygulama verilerini temizlediğinizde bu veriler silinir.
 
 ### 3. Üçüncü Taraf Hizmetleri (Reklam, Analitik ve Çökme Raporlama)
-Bu ücretsiz oyunu desteklemek, hataları tespit etmek ve oyun deneyimini geliştirmek amacıyla aşağıdaki Google hizmetleri kullanılmaktadır:
+Bu ücretsiz oyunu desteklemek, hataları tespit etmek ve oyun deneyimini geliştirmek amacıyla aşağıdaki üçüncü taraf hizmetler kullanılmaktadır:
 
-- **Google AdMob (Google Mobile Ads SDK):** Banner ve ödüllü video reklamların sunulması için kullanılır. Google AdMob ve iş ortakları; reklam sunumu, kişiselleştirme (izin verildiği ölçüde), sıklık kısıtlaması ve sahtekarlığın önlenmesi amacıyla cihaz tanımlayıcıları (Google Reklam Kimliği), IP adresi ve reklam etkileşim verilerini işleyebilir.
+- **Unity LevelPlay (ironSource) ve Unity Ads:** Banner ve ödüllü video reklamların aracılanması ve sunulması için kullanılır. Unity LevelPlay, Unity Ads ve reklam ortakları; reklam sunumu, kişiselleştirme (izin verildiği ölçüde), sıklık kısıtlaması, ölçümleme ve sahtekarlığın önlenmesi amacıyla cihaz tanımlayıcıları (Google Reklam Kimliği), IP adresi, IP kaynaklı yaklaşık konum, cihaz bilgileri ve reklam etkileşim verilerini işleyebilir.
 - **Firebase Analytics (Google LLC):** Bulmaca başlatma, tamamlama, ekran görüntüleme ve ödüllü reklam kullanımı gibi toplu ve anonimleştirilmiş kullanım istatistiklerini analiz ederek oyunu iyileştirmek için kullanılır. Uygulama örneği tanımlayıcısı, cihaz modeli, işletim sistemi sürümü ve uygulama içi olay verilerini işleyebilir.
 - **Firebase Crashlytics (Google LLC):** Uygulama çökmelerini, yığın izlerini (stack trace) ve reklam yükleme hatası gibi ölümcül olmayan (non-fatal) teknik hata kayıtlarını toplayarak kararlılığı artırmak için kullanılır.
 
-Google'ın bu hizmetlerdeki veri işleme esasları hakkında ayrıntılı bilgi için:
+Bu hizmet sağlayıcıların veri işleme esasları hakkında ayrıntılı bilgi için:
+- [Unity Gizlilik Politikası](https://unity.com/legal/privacy-policy)
+- [ironSource / Unity LevelPlay Gizlilik Politikası](https://developers.is.com/ironsource-mobile/air/ironsource-mobile-privacy-policy/)
 - [Google Gizlilik Politikası](https://policies.google.com/privacy)
-- [Google İş Ortağı Uygulamalarındaki Verileri Nasıl Kullanır](https://policies.google.com/technologies/partner-sites)
 - [Firebase Gizlilik ve Güvenlik](https://firebase.google.com/support/privacy)
 
 Android cihazınızın **Ayarlar > Google > Reklamlar** menüsünden reklam kimliğinizi sıfırlayabilir veya kişiselleştirilmiş reklamları kapatabilirsiniz.
 
 ### 4. İzinler
 - **Titreşim (`android.permission.VIBRATE`):** Yalnızca oyun içi hamlelerde dokunsal geri bildirim sağlamak için kullanılır.
-- **İnternet ve Ağ Durumu (`android.permission.INTERNET`, `android.permission.ACCESS_NETWORK_STATE`):** Google AdMob reklamlarını yüklemek, Firebase Analytics/Crashlytics teknik verilerini iletmek ve Google Play uygulama içi güncelleme/değerlendirme akışlarını çalıştırmak için kullanılır.
+- **İnternet ve Ağ Durumu (`android.permission.INTERNET`, `android.permission.ACCESS_NETWORK_STATE`):** Unity LevelPlay / Unity Ads reklamlarını yüklemek, Firebase Analytics/Crashlytics teknik verilerini iletmek ve Google Play uygulama içi güncelleme/değerlendirme akışlarını çalıştırmak için kullanılır.
 
 ### 5. Çocukların Gizliliği
 Bu uygulama 13 yaş ve üzeri genel kitleye yöneliktir. 13 yaşın altındaki çocuklardan bilerek kişisel veri toplanmamaktadır.
