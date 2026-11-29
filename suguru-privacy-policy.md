@@ -1,53 +1,63 @@
 # Gizlilik Politikası / Privacy Policy
 
-**Son Güncelleme / Last Updated:** 10 Kasım 2026
+**Son Güncelleme / Last Updated:** 29 Kasım 2026 / November 29, 2026
 
-**Suguru: Tectonic Bulmaca / Suguru: Tectonic Number Puzzle** ("Uygulama") olarak kullanıcılarımızın gizliliğine büyük önem veriyoruz. Bu Gizlilik Politikası, Uygulama'nın kullanımı sırasında toplanan, işlenen veya saklanan veriler hakkında sizi bilgilendirmek amacıyla hazırlanmıştır.
+**Suguru: Tectonic Bulmaca / Suguru: Tectonic Number Puzzle** ("Uygulama") olarak kullanıcılarımızın gizliliğine büyük önem veriyoruz. Bu Gizlilik Politikası, Uygulama'nın kullanımı sırasında işlenen veya saklanan veriler hakkında sizi bilgilendirmek amacıyla hazırlanmıştır.
 
 ---
 
 ### 1. Kişisel Verilerin Toplanması (Personal Data Collection)
-Uygulama doğrudan ad, soyad, e-posta adresi, telefon numarası veya kesin coğrafi konum gibi **hiçbir kişisel kimlik bilgisini TOPLAMAZ ve sunucularında DEPOLAMAZ**. Herhangi bir kullanıcı kaydı veya hesap açma zorunluluğu yoktur.
+Uygulama doğrudan ad, soyad, e-posta adresi, telefon numarası veya kesin GPS konumu gibi **hiçbir kişisel kimlik bilgisini TOPLAMAZ ve geliştirici sunucularında DEPOLAMAZ**. Herhangi bir kullanıcı kaydı veya hesap açma zorunluluğu yoktur.
 
 ---
 
 ### 2. Cihaz İçi Yerel Depolama (Local Storage)
-Oyun deneyiminizi kesintisiz sürdürebilmeniz amacıyla yalnızca aşağıdaki bilgiler **cihazınızın kendi yerel hafızasında** (Android SharedPreferences / DataStore) saklanır:
-* Aktif oyun durumu ve çözülen hamleler (kaldığınız yerden devam edebilmeniz için)
-* Oyun istatistikleri (en iyi tamamlama süreleri, çözülen bulmaca sayıları)
-* Tercih edilen ayarlar (dil seçimi, tema tercihi, ses ve titreşim durumu)
+Oyun deneyiminizi kesintisiz sürdürebilmeniz amacıyla yalnızca aşağıdaki bilgiler **cihazınızın kendi yerel hafızasında** (`Android SharedPreferences`) saklanır:
+* Aktif oyun durumu ve hamleler (kaldığınız yerden devam edebilmeniz için)
+* Oyun istatistikleri, ustalık rozetleri ve günlük seri ilerlemesi
+* Tercih edilen ayarlar (dil seçimi, gece/gündüz tema tercihi, titreşim ve hata vurgulama durumu)
 * Jeton (Coin) bakiyesi ve günlük bonus tarihi
+* Bölgesel reklam onay (GDPR) tercihi
 
-Bu veriler tamamen yereldir, geliştiriciye veya harici özel sunuculara iletilmez. Uygulama verilerini temizlediğinizde veya uygulamayı kaldırdığınızda bu veriler silinir.
-
----
-
-### 3. Reklam Hizmetleri ve Üçüncü Taraf SDK'lar (Advertising & Third-Party SDKs)
-Uygulamamızın ücretsiz kalmasını sağlamak ve oyun içi ödüllü ipucu sistemi sunmak amacıyla **Google AdMob** (Google Mobile Ads SDK) kütüphanesini kullanmaktayız.
-
-* Google AdMob, reklamların sunulması, sıklık sınırlandırması ve sahtecilik önleme amacıyla cihaz tanımlayıcılarını (örneğin Android Reklam Kimliği - GAID), yaklaşık konum (ülke/şehir düzeyi) ve genel performans/hata tanı verilerini Google'ın kendi gizlilik ilkeleri doğrultusunda işleyebilir.
-* Google'ın verileri nasıl kullandığı hakkında detaylı bilgiye aşağıdaki bağlantıdan ulaşabilirsiniz:  
-  [Google Gizlilik ve Şartlar](https://policies.google.com/privacy) ve [Google Reklam Teknolojileri](https://policies.google.com/technologies/ads)
+Bu veriler yalnızca cihazınızda tutulur; uygulama verilerini temizlediğinizde veya uygulamayı kaldırdığınızda silinir.
 
 ---
 
-### 4. Kullanılan İzinler (App Permissions)
-* `android.permission.INTERNET` & `android.permission.ACCESS_NETWORK_STATE`: Reklamların yüklenmesi ve Google Play servisleri için gereklidir.
+### 3. Reklam, Analitik ve Üçüncü Taraf SDK'lar (Advertising, Analytics & Third-Party SDKs)
+Uygulamamızın ücretsiz sunulabilmesi, ödüllü ipucu/jeton sisteminin çalışması ve uygulama kararlılığının iyileştirilmesi amacıyla aşağıdaki üçüncü taraf hizmetler kullanılmaktadır:
+
+* **Unity LevelPlay (ironSource) & Unity Ads:** Banner ve ödüllü video reklamların sunulması, sıklık sınırlandırması ve sahtecilik önleme amacıyla cihaz tanımlayıcıları (Android Reklam Kimliği — GAID), IP tabanlı yaklaşık konum (ülke/şehir düzeyi), reklam etkileşimleri ve tanı verilerini kendi gizlilik ilkeleri doğrultusunda işleyebilir.  
+  * [Unity Gizlilik Politikası](https://unity.com/legal/game-player-and-app-user-privacy-policy)
+  * [ironSource / LevelPlay Gizlilik Politikası](https://developers.is.com/ironsource-mobile/air/ironsource-mobile-privacy-policy/)
+
+* **Google Firebase Analytics & Firebase Crashlytics:** Oyun deneyimini geliştirmek ve çökmeleri tespit edip gidermek amacıyla anonim uygulama içi etkileşim olayları, performans ölçümleri ve çökme günlükleri (crash logs / diagnostics) işlenir.  
+  * [Firebase Gizlilik ve Güvenlik](https://firebase.google.com/support/privacy) ve [Google Gizlilik İlkeleri](https://policies.google.com/privacy)
+
+---
+
+### 4. GDPR / EEA, Birleşik Krallık ve İsviçre Gizlilik Tercihleri
+Avrupa Ekonomik Alanı (EEA), Birleşik Krallık (UK) ve İsviçre'deki kullanıcılara reklam SDK'sı başlatılmadan önce uygulama içi gizlilik onay penceresi gösterilir. Kullanıcılar **kişiselleştirilmiş reklamlar** veya **yalnızca kişiselleştirilmemiş reklamlar** arasında seçim yapabilir ve tercihlerini diledikleri zaman **Ayarlar → Gizlilik Tercihleri (Settings → Privacy Options)** üzerinden güncelleyebilirler.
+
+---
+
+### 5. Kullanılan İzinler (App Permissions)
+* `android.permission.INTERNET` & `android.permission.ACCESS_NETWORK_STATE`: Reklamların yüklenmesi, analitik/çökme raporlaması ve Google Play servisleri için gereklidir.
+* `com.google.android.gms.permission.AD_ID`: Reklam ve sahtecilik önleme amacıyla Android Reklam Kimliği'ne erişim sağlar.
 * `android.permission.VIBRATE`: Oyun esnasında dokunmatik geri bildirim (haptic feedback) sağlamak amacıyla kullanılır; ayarlardan kapatılabilir.
 
 ---
 
-### 5. Çocukların Gizliliği (Children's Privacy)
-Uygulamamız her yaştan kullanıcı için güvenli zeka ve mantık içeriği sunar. 13 yaşın (veya ilgili yargı alanındaki geçerli yaşın) altındaki çocuklardan bilerek herhangi bir kişisel veri toplanmamaktadır.
+### 6. Çocukların Gizliliği (Children's Privacy)
+Uygulamamız 13 yaşın (veya ilgili yargı alanındaki geçerli yaşın) altındaki çocukları hedeflemez ve bilerek bu yaş grubundan kişisel veri toplamaz.
 
 ---
 
-### 6. Değişiklikler ve Güncellemeler
+### 7. Değişiklikler ve Güncellemeler (Updates)
 Bu Gizlilik Politikası zaman zaman güncellenebilir. Güncel sürüm bu sayfa üzerinden her zaman erişilebilir olacaktır.
 
 ---
 
-### 7. İletişim (Contact Us)
+### 8. İletişim (Contact Us)
 Bu politika veya veri gizliliği ile ilgili sorularınız için bizimle iletişime geçebilirsiniz:
-* **Geliştirici:** Tuna Tahsildaroğlu
-* **E-posta:** tunatahsildaroglu@gmail.com
+* **Geliştirici / Developer:** Tuna Tahsildaroğlu
+* **E-posta / Email:** tunatahsildaroglu@gmail.com
