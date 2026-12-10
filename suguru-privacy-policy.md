@@ -1,6 +1,6 @@
 # Gizlilik Politikası / Privacy Policy
 
-**Son Güncelleme / Last Updated:** 29 Kasım 2026 / November 29, 2026
+**Son Güncelleme / Last Updated:** 10 Aralık 2026 / December 10, 2026
 
 **Suguru: Tectonic Bulmaca / Suguru: Tectonic Number Puzzle** ("Uygulama") olarak kullanıcılarımızın gizliliğine büyük önem veriyoruz. Bu Gizlilik Politikası, Uygulama'nın kullanımı sırasında işlenen veya saklanan veriler hakkında sizi bilgilendirmek amacıyla hazırlanmıştır.
 
@@ -26,9 +26,10 @@ Bu veriler yalnızca cihazınızda tutulur; uygulama verilerini temizlediğinizd
 ### 3. Reklam, Analitik ve Üçüncü Taraf SDK'lar (Advertising, Analytics & Third-Party SDKs)
 Uygulamamızın ücretsiz sunulabilmesi, ödüllü ipucu/jeton sisteminin çalışması ve uygulama kararlılığının iyileştirilmesi amacıyla aşağıdaki üçüncü taraf hizmetler kullanılmaktadır:
 
-* **Unity LevelPlay (ironSource) & Unity Ads:** Banner ve ödüllü video reklamların sunulması, sıklık sınırlandırması ve sahtecilik önleme amacıyla cihaz tanımlayıcıları (Android Reklam Kimliği — GAID), IP tabanlı yaklaşık konum (ülke/şehir düzeyi), reklam etkileşimleri ve tanı verilerini kendi gizlilik ilkeleri doğrultusunda işleyebilir.  
+* **Unity LevelPlay (ironSource), Unity Ads & Liftoff (Vungle):** Banner ve ödüllü video reklamların sunulması, sıklık sınırlandırması ve sahtecilik önleme amacıyla cihaz tanımlayıcıları (Android Reklam Kimliği — GAID), IP tabanlı yaklaşık konum (ülke/şehir düzeyi), reklam etkileşimleri ve tanı verilerini kendi gizlilik ilkeleri doğrultusunda işleyebilir.  
   * [Unity Gizlilik Politikası](https://unity.com/legal/game-player-and-app-user-privacy-policy)
   * [ironSource / LevelPlay Gizlilik Politikası](https://developers.is.com/ironsource-mobile/air/ironsource-mobile-privacy-policy/)
+  * [Liftoff (Vungle) Gizlilik Politikası](https://liftoff.io/privacy-policy/)
 
 * **Google Firebase Analytics & Firebase Crashlytics:** Oyun deneyimini geliştirmek ve çökmeleri tespit edip gidermek amacıyla anonim uygulama içi etkileşim olayları, performans ölçümleri ve çökme günlükleri (crash logs / diagnostics) işlenir.  
   * [Firebase Gizlilik ve Güvenlik](https://firebase.google.com/support/privacy) ve [Google Gizlilik İlkeleri](https://policies.google.com/privacy)

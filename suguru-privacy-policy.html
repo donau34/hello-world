@@ -18,9 +18,9 @@
                 --primary: #757DE8;
                 --text: #F1F5F9;
                 --text-secondary: #94A3B8;
-                --bg: #121418;
-                --card-bg: #1B1F27;
-                --border: #282E3B;
+                --bg: #0F172A;
+                --card-bg: #1E293B;
+                --border: #334155;
             }
         }
         body {
@@ -87,34 +87,45 @@
 <body>
     <div class="container">
         <h1>Gizlilik Politikası / Privacy Policy</h1>
-        <div class="date">Son Güncelleme / Last Updated: 10 Kasım 2026</div>
+        <div class="date">Son Güncelleme / Last Updated: 10 Aralık 2026 / December 10, 2026</div>
 
-        <p><strong>Suguru: Tectonic Bulmaca / Suguru: Tectonic Number Puzzle</strong> ("Uygulama") olarak kullanıcılarımızın gizliliğine büyük önem veriyoruz. Bu metin, Uygulama kullanılırken verilerin nasıl ele alındığını açıklamaktadır.</p>
+        <p><strong>Suguru: Tectonic Bulmaca / Suguru: Tectonic Number Puzzle</strong> ("Uygulama") olarak kullanıcılarımızın gizliliğine büyük önem veriyoruz. Bu Gizlilik Politikası, Uygulama kullanılırken verilerin nasıl ele alındığını açıklamaktadır.</p>
 
-        <h2>1. Kişisel Veriler (Personal Data)</h2>
-        <p>Uygulama doğrudan ad, e-posta, telefon veya kesin konum gibi hiçbir kişisel kimlik verisi <strong>toplamaz ve harici sunucularda saklamaz</strong>. Hesap oluşturma zorunluluğu yoktur.</p>
+        <h2>1. Kişisel Verilerin Toplanması (Personal Data Collection)</h2>
+        <p>Uygulama doğrudan ad, soyad, e-posta, telefon veya kesin GPS konumu gibi hiçbir kişisel kimlik verisi <strong>toplamaz ve geliştirici sunucularında saklamaz</strong>. Hesap oluşturma zorunluluğu yoktur.</p>
 
         <h2>2. Cihaz İçi Yerel Depolama (Local Storage)</h2>
-        <p>Oyun deneyiminizi sürdürebilmeniz adına yalnızca aşağıdaki veriler cihazınızın yerel hafızasında saklanır:</p>
+        <p>Oyun deneyiminizi sürdürebilmeniz adına yalnızca aşağıdaki veriler cihazınızın yerel hafızasında (<code>Android SharedPreferences</code>) saklanır:</p>
         <ul>
             <li>Aktif bulmaca hamleleri ve ilerleme durumu</li>
-            <li>En iyi süreler ve oyun istatistikleri</li>
-            <li>Arayüz tercihleri (dil seçimi, tema, titreşim/ses ayarları)</li>
+            <li>Oyun istatistikleri, ustalık rozetleri ve günlük seri ilerlemesi</li>
+            <li>Arayüz tercihleri (dil seçimi, tema, titreşim ve hata vurgulama ayarları)</li>
             <li>Jeton (Coin) bakiyesi ve günlük bonus takibi</li>
+            <li>Bölgesel reklam onay (GDPR) tercihi</li>
         </ul>
-        <p>Bu veriler üçüncü taraflarla paylaşılmaz ve uygulama silindiğinde tamamen temizlenir.</p>
+        <p>Bu veriler yalnızca cihazınızda tutulur; uygulama verileri temizlendiğinde veya uygulama kaldırıldığında silinir.</p>
 
-        <h2>3. Reklam Hizmetleri (Google AdMob)</h2>
-        <p>Uygulamayı ücretsiz sunabilmek ve ödüllü ipucu imkanı sağlamak için Google AdMob kütüphanesi kullanılmaktadır. Google AdMob, reklamların görüntülenmesi ve sahteciliğin önlenmesi amacıyla cihaz tanımlayıcılarını (ör. Advertising ID) ve anonim tanı verilerini işleyebilir.</p>
-        <p>Ayrıntılı bilgi için: <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener">Google Gizlilik ve Reklam İlkeleri</a></p>
-
-        <h2>4. Kullanılan İzinler (Permissions)</h2>
+        <h2>3. Reklam, Analitik ve Üçüncü Taraf SDK'lar</h2>
+        <p>Uygulamayı ücretsiz sunabilmek, ödüllü ipucu/jeton sistemi sağlamak ve uygulama kararlılığını artırmak için aşağıdaki hizmetler kullanılmaktadır:</p>
         <ul>
-            <li><code>android.permission.INTERNET</code>: AdMob reklamları ve Google Play servisleri için kullanılır.</li>
+            <li><strong>Unity LevelPlay (ironSource), Unity Ads &amp; Liftoff (Vungle):</strong> Reklamların sunulması ve sahteciliğin önlenmesi amacıyla cihaz tanımlayıcılarını (Advertising ID / GAID), IP tabanlı yaklaşık konumu, reklam etkileşimlerini ve tanı verilerini işleyebilir. (<a href="https://unity.com/legal/game-player-and-app-user-privacy-policy" target="_blank" rel="noopener">Unity Gizlilik Politikası</a> | <a href="https://developers.is.com/ironsource-mobile/air/ironsource-mobile-privacy-policy/" target="_blank" rel="noopener">ironSource / LevelPlay Gizlilik Politikası</a> | <a href="https://liftoff.io/privacy-policy/" target="_blank" rel="noopener">Liftoff (Vungle) Gizlilik Politikası</a>)</li>
+            <li><strong>Google Firebase Analytics &amp; Crashlytics:</strong> Uygulama kalitesini iyileştirmek ve çökmeleri gidermek için anonim etkileşim olayları, performans ve çökme günlükleri işlenir. (<a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase Gizlilik</a> | <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Gizlilik İlkeleri</a>)</li>
+        </ul>
+
+        <h2>4. GDPR / EEA, Birleşik Krallık ve İsviçre Gizlilik Tercihleri</h2>
+        <p>EEA, Birleşik Krallık ve İsviçre'deki kullanıcılara reklamlar başlatılmadan önce uygulama içi onay penceresi gösterilir. Kullanıcılar kişiselleştirilmiş veya yalnızca kişiselleştirilmemiş reklamları seçebilir ve tercihlerini diledikleri zaman <strong>Ayarlar &rarr; Gizlilik Tercihleri (Settings &rarr; Privacy Options)</strong> üzerinden değiştirebilirler.</p>
+
+        <h2>5. Kullanılan İzinler (Permissions)</h2>
+        <ul>
+            <li><code>android.permission.INTERNET</code> &amp; <code>android.permission.ACCESS_NETWORK_STATE</code>: Reklamlar, analitik/çökme raporlaması ve Google Play servisleri için kullanılır.</li>
+            <li><code>com.google.android.gms.permission.AD_ID</code>: Reklam ve sahtecilik önleme amacıyla Advertising ID erişimi sağlar.</li>
             <li><code>android.permission.VIBRATE</code>: Hamlelerde dokunma hissi (haptic feedback) için kullanılır.</li>
         </ul>
 
-        <h2>5. İletişim (Contact)</h2>
+        <h2>6. Çocukların Gizliliği (Children's Privacy)</h2>
+        <p>Uygulamamız 13 yaşın (veya ilgili yargı alanındaki geçerli yaşın) altındaki çocukları hedeflemez ve bilerek bu yaş grubundan kişisel veri toplamaz.</p>
+
+        <h2>7. İletişim (Contact)</h2>
         <p>Gizlilikle ilgili tüm sorularınız için geliştiriciyle iletişime geçebilirsiniz:<br>
         <strong>Geliştirici:</strong> Tuna Tahsildaroğlu<br>
         <strong>E-posta:</strong> <a href="mailto:tunatahsildaroglu@gmail.com">tunatahsildaroglu@gmail.com</a></p>
