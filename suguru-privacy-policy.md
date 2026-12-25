@@ -1,6 +1,6 @@
 # Gizlilik Politikası / Privacy Policy
 
-**Son Güncelleme / Last Updated:** 10 Aralık 2026 / December 10, 2026
+**Son Güncelleme / Last Updated:** 25 Aralık 2026 / December 25, 2026
 
 **Suguru: Tectonic Bulmaca / Suguru: Tectonic Number Puzzle** ("Uygulama") olarak kullanıcılarımızın gizliliğine büyük önem veriyoruz. Bu Gizlilik Politikası, Uygulama'nın kullanımı sırasında işlenen veya saklanan veriler hakkında sizi bilgilendirmek amacıyla hazırlanmıştır.
 
@@ -26,7 +26,8 @@ Bu veriler yalnızca cihazınızda tutulur; uygulama verilerini temizlediğinizd
 ### 3. Reklam, Analitik ve Üçüncü Taraf SDK'lar (Advertising, Analytics & Third-Party SDKs)
 Uygulamamızın ücretsiz sunulabilmesi, ödüllü ipucu/jeton sisteminin çalışması ve uygulama kararlılığının iyileştirilmesi amacıyla aşağıdaki üçüncü taraf hizmetler kullanılmaktadır:
 
-* **Unity LevelPlay (ironSource), Unity Ads & Liftoff (Vungle):** Banner ve ödüllü video reklamların sunulması, sıklık sınırlandırması ve sahtecilik önleme amacıyla cihaz tanımlayıcıları (Android Reklam Kimliği — GAID), IP tabanlı yaklaşık konum (ülke/şehir düzeyi), reklam etkileşimleri ve tanı verilerini kendi gizlilik ilkeleri doğrultusunda işleyebilir.  
+* **Google AdMob, Unity LevelPlay (ironSource), Unity Ads & Liftoff (Vungle):** Banner ve ödüllü video reklamların sunulması, sıklık sınırlandırması ve sahtecilik önleme amacıyla cihaz tanımlayıcıları (Android Reklam Kimliği — GAID), IP tabanlı yaklaşık konum (ülke/şehir düzeyi), reklam etkileşimleri ve tanı verilerini kendi gizlilik ilkeleri doğrultusunda işleyebilir.  
+  * [Google Gizlilik Politikası](https://policies.google.com/privacy) ve [Google Reklam Teknolojileri](https://policies.google.com/technologies/ads)
   * [Unity Gizlilik Politikası](https://unity.com/legal/game-player-and-app-user-privacy-policy)
   * [ironSource / LevelPlay Gizlilik Politikası](https://developers.is.com/ironsource-mobile/air/ironsource-mobile-privacy-policy/)
   * [Liftoff (Vungle) Gizlilik Politikası](https://liftoff.io/privacy-policy/)
@@ -37,7 +38,7 @@ Uygulamamızın ücretsiz sunulabilmesi, ödüllü ipucu/jeton sisteminin çalı
 ---
 
 ### 4. GDPR / EEA, Birleşik Krallık ve İsviçre Gizlilik Tercihleri
-Avrupa Ekonomik Alanı (EEA), Birleşik Krallık (UK) ve İsviçre'deki kullanıcılara reklam SDK'sı başlatılmadan önce uygulama içi gizlilik onay penceresi gösterilir. Kullanıcılar **kişiselleştirilmiş reklamlar** veya **yalnızca kişiselleştirilmemiş reklamlar** arasında seçim yapabilir ve tercihlerini diledikleri zaman **Ayarlar → Gizlilik Tercihleri (Settings → Privacy Options)** üzerinden güncelleyebilirler.
+Avrupa Ekonomik Alanı (EEA), Birleşik Krallık (UK) ve İsviçre'deki kullanıcılara reklam SDK'ları başlatılmadan önce Google User Messaging Platform (UMP) üzerinden gizlilik onay penceresi gösterilir. Kullanıcılar **kişiselleştirilmiş reklamlar** veya **yalnızca kişiselleştirilmemiş reklamlar** arasında seçim yapabilir ve tercihlerini diledikleri zaman **Ayarlar → Gizlilik Tercihleri (Settings → Privacy Options)** üzerinden güncelleyebilirler.
 
 ---
 
